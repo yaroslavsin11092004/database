@@ -1,0 +1,8 @@
+[package]
+name = "lab3"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+postgres = "0.19.11"
+orm_derive = { path = "./orm_derive" }
